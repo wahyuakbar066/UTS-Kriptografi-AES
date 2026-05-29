@@ -1,0 +1,4 @@
+Ini adalah file rahasia.
+Berisi informasi penting yang harus dilindungi.
+AES (Advanced Encryption Standard) menjamin kerahasiaannya.
+Dibuat untuk tugas implementasi AES menggunakan Python.
